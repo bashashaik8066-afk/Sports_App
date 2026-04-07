@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.badminton-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e1b4b 0%, #4c1d95 50%, #7c3aed 100%);
+  padding: 2rem;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #ffffff;
+}
+
+.badminton-heading {
+  text-align: center;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  margin-bottom: 2rem;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+
+.back-link-box {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: white;
+  text-decoration: none;
+  font-size: 1.05rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, #7c3aed, #9333ea);
+  padding: 0.8rem 1.4rem;
+  border-radius: 999px;
+  box-shadow: 0 8px 20px rgba(124, 58, 237, 0.35);
+  transition: 0.3s ease;
+}
+
+.back-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(124, 58, 237, 0.45);
+}
+
+.section-title {
+  font-size: clamp(1.5rem, 4vw, 2.2rem);
+  margin: 3rem 0 1.5rem;
+  text-align: center;
+  color: #f5f3ff;
+  position: relative;
+}
+
+.section-title::after {
+  content: '';
+  width: 80px;
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #c084fc, #f0abfc);
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -10px;
+}
+
+.leagues-grid,
+.matches-grid,
+.players-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+
+.league-card,
+.match-card,
+.player-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 1.4rem;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+  transition: all 0.35s ease;
+}
+
+.league-card:hover,
+.match-card:hover,
+.player-card:hover {
+  transform: translateY(-8px);
+}
+
+.league-name,
+.match-title,
+.player-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #2e1065;
+  margin-bottom: 0.8rem;
+}
+
+.match-title span {
+  color: #7c3aed;
+  font-weight: 800;
+}
+
+.league-info,
+.match-info,
+.player-info {
+  font-size: 0.95rem;
+  color: #5b21b6;
+  margin-bottom: 0.45rem;
+}
+
+.match-result {
+  margin-top: 0.8rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #6d28d9;
+  background: rgba(124, 58, 237, 0.08);
+  padding: 0.55rem 0.9rem;
+  border-radius: 14px;
+}
+
+.player-image {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 1rem;
+}
+
+.loading-text {
+  color: #ffffff;
+  text-align: center;
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  margin-top: 5rem;
+}
+
+@media screen and (max-width: 768px) {
+  .badminton-page {
+    padding: 1.2rem;
+  }
+
+  .leagues-grid,
+  .matches-grid,
+  .players-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .player-image {
+    height: 220px;
+  }
+}

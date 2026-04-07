@@ -1,0 +1,152 @@
+.football-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+  padding: 30px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.football-heading {
+  color: #ffffff;
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.back-link-box {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.back-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  background-color: #2563eb;
+  padding: 10px 20px;
+  border-radius: 10px;
+  display: inline-block;
+}
+
+.back-link:hover {
+  background-color: #1d4ed8;
+}
+
+.section-title {
+  color: #f8fafc;
+  font-size: 28px;
+  margin-bottom: 18px;
+  margin-top: 10px;
+}
+
+.leagues-grid,
+.matches-grid,
+.players-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.match-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+  transition: transform 0.3s ease;
+}
+
+.league-card,
+.player-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+  transition: transform 0.3s ease;
+}
+
+.league-card:hover,
+.match-card:hover,
+.player-card:hover {
+  transform: translateY(-6px);
+}
+
+.league-name,
+.match-title,
+.player-name {
+  font-size: 22px;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.league-sport,
+.match-info,
+.player-info {
+  font-size: 16px;
+  color: #475569;
+  margin-bottom: 8px;
+}
+
+.player-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 14px;
+}
+
+.loading-text {
+  color: #ffffff;
+  text-align: center;
+  font-size: 28px;
+  margin-top: 50px;
+}
+
+@media screen and (max-width: 768px) {
+  .football-page {
+    padding: 20px;
+  }
+
+  .football-heading {
+    font-size: 30px;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+
+  .league-name,
+  .match-title,
+  .player-name {
+    font-size: 20px;
+  }
+
+  .player-image {
+    height: 220px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .football-heading {
+    font-size: 26px;
+  }
+
+  .section-title {
+    font-size: 22px;
+  }
+
+  .back-link {
+    font-size: 16px;
+    padding: 8px 16px;
+  }
+
+  .leagues-grid,
+  .matches-grid,
+  .players-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .player-image {
+    height: 200px;
+  }
+}
